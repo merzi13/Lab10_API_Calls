@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lab 10 - API Calls</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="buttons">
+      <button id="fetchBtn" type="button">Fetch Data with fetch()</button>
+      <button id="xhrBtn" type="button">Fetch Data with XHR</button>
+    </div>
+
+    <h2>Create / Update Post</h2>
+
+    <form id="postForm" novalidate>
+      <input type="number" id="postId" placeholder="Post ID (for PUT)">
+
+      <input type="text" id="title" placeholder="Post Title" >
+
+      <textarea id="body" placeholder="Post Body"></textarea>
+
+      <button type="submit" id="postBtn">Send POST</button>
+      <button type="submit" id="putBtn">Send PUT</button>
+    </form>
+
+    <div id="message"></div>
+
+    <div id="result" class="result">Click the Fetch Data button to load data.</div>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
